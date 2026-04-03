@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Email template builder (standalone)</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="top">
+        <div>
+          <h1>Email template builder</h1>
+          <p>No Node required — run ./run-standalone.sh and open the URL shown</p>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn" id="btn-reset">Reset template</button>
+          <button type="button" class="btn btn-primary" id="btn-copy">Copy HTML</button>
+        </div>
+      </header>
+
+      <div id="load-error" class="alert" hidden></div>
+      <div id="loading" class="loading">Loading template…</div>
+
+      <div class="layout">
+        <aside>
+          <div class="panel" id="meta-panel">
+            <h3>Document &amp; meta</h3>
+            <div class="field">
+              <label><span>Title (&lt;title&gt;)</span></label>
+              <input type="text" data-meta="title" placeholder="Email subject / title" />
+            </div>
+            <div class="field">
+              <label><span>HTML lang</span></label>
+              <input type="text" data-meta="lang" placeholder="en" />
+            </div>
+            <div class="field">
+              <label><span>Charset</span></label>
+              <input type="text" data-meta="charset" placeholder="utf-8" />
+            </div>
+            <div class="field">
+              <label><span>Viewport</span></label>
+              <input type="text" data-meta="viewport" placeholder="width=device-width" />
+            </div>
+            <div class="field">
+              <label><span>Meta description</span></label>
+              <input type="text" data-meta="description" />
+            </div>
+            <div class="field">
+              <label><span>Content-Type</span></label>
+              <input type="text" data-meta="contentType" />
+            </div>
+            <div class="field">
+              <label><span>X-UA-Compatible</span></label>
+              <input type="text" data-meta="xUaCompatible" />
+            </div>
+            <p class="hint">
+              Changes apply immediately. Other
+              <code>&lt;head&gt;</code> tags stay in source.
+            </p>
+          </div>
+
+          <div class="panel">
+            <h3>Blocks — drag to canvas</h3>
+            <p class="hint" style="margin-top: 0">
+              Drop on the canvas to insert before
+              <code>&lt;/body&gt;</code>.
+            </p>
+            <div class="palette-scroll" id="palette"></div>
+          </div>
+        </aside>
+
+        <main>
+          <div class="tabs">
+            <button type="button" class="tab active" data-tab="preview">Preview</button>
+            <button type="button" class="tab" data-tab="code">HTML</button>
+          </div>
+
+          <div class="canvas-wrap" id="canvas-drop">
+            <div class="drop-overlay"><span>Drop to insert block</span></div>
+            <iframe id="preview-frame" title="Preview" sandbox="allow-same-origin"></iframe>
+            <div id="code-area">
+              <textarea id="html-source" spellcheck="false"></textarea>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

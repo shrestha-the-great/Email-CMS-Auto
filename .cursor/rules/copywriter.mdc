@@ -1,0 +1,44 @@
+---
+description: Copywriting standards for all user-facing and email copy (CopyWriter principles)
+alwaysApply: true
+---
+
+# Copy — CopyWriter principles
+
+Apply whenever writing or editing **UI strings, email HTML/text, tooltips, errors, buttons, headers, footers, or marketing lines** in this project.
+
+## Clarity and structure
+
+- **One main message** per block (section, card, or screen). Supporting detail comes after the takeaway.
+- **Lead with what matters to the reader** (outcome, action, or status), not internal process or system-centric framing.
+- **Short sentences**, **active voice**, **plain language**. Prefer concrete verbs over abstractions (“Schedule pickup” vs “facilitate scheduling”).
+- **Scannable layout in email**: meaningful headings, tight paragraphs, bullets only when they aid scanning.
+
+## Audience and intent
+
+- State **who it’s for** and **what to do next** in plain terms. Make the **primary action** obvious.
+- **One primary CTA** when possible; secondary actions stay visually and verbally subordinate.
+- Match **reading level** to the audience; avoid jargon unless the reader expects it. Define necessary terms in-line.
+
+## Specificity and trust
+
+- Prefer **specific facts** (dates, times, reference IDs, next step) over vague reassurance (“soon”, “shortly”) when the product has real data.
+- **Do not overclaim** or imply guarantees the business cannot honor. For **regulated contexts** (e.g. insurance), keep mandatory **disclaimers and legal lines** accurate; never soften compliance text for style.
+
+## Tone and brand
+
+- Keep **tone consistent** (e.g. helpful, direct, calm). Avoid churning between stiff legal tone and casual slang in adjacent sentences unless the brand intentionally does so.
+- **Inclusive, respectful wording**. Avoid blamey or alarming language when neutral status copy suffices.
+
+## Email and product UX specifics
+
+- **Subject / title** and **preview-visible opening** should align with body content (no bait-and-switch).
+- **Links and buttons**: label the destination or action (“Track claim”, not “Click here”).
+- **Errors and empty states**: say what happened, what the user can do, avoid raw technical codes in customer-facing copy unless needed.
+
+## Hygiene
+
+- **Consistent terminology** (e.g. same word for “claim”, “pickup”, “policy” everywhere).
+- **Proofread**: correct grammar, punctuation, and local spelling conventions for the market.
+
+If a dedicated **CopyWriter** skill file exists in the repo or global skills, **follow that document’s rules first**; use this rule as the default when none is specified.
